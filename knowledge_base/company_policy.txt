@@ -1,0 +1,58 @@
+ABC TECHNOLOGIES — COMPANY POLICY DOCUMENT
+============================================
+
+1. REFUND POLICY
+-----------------
+- Customers may request a full refund within 30 days of purchase.
+- Refunds after 30 days are subject to a 20% processing fee.
+- Annual subscription refunds are prorated based on remaining months.
+- Refund requests must be reviewed and approved by a human supervisor before processing.
+- Refund processing takes 5-10 business days after approval.
+- No refunds are provided for add-on services already consumed.
+
+2. SERVICE LEVEL AGREEMENT (SLA)
+---------------------------------
+- System uptime guarantee: 99.9% availability.
+- Critical issues (system down): Response within 1 hour, resolution within 4 hours.
+- High-priority issues (major feature broken): Response within 4 hours, resolution within 24 hours.
+- Medium-priority issues (minor bugs): Response within 8 hours, resolution within 48 hours.
+- Low-priority issues (general queries): Response within 24 hours.
+
+3. SUBSCRIPTION CANCELLATION POLICY
+-------------------------------------
+- Customers can cancel their subscription at any time.
+- Cancellation requests must be approved by a human supervisor.
+- Active subscriptions remain usable until the end of the current billing period.
+- Data retention after cancellation: 90 days (data is deleted after this period).
+- Customers must download their data before the retention period expires.
+
+4. ACCOUNT MANAGEMENT POLICY
+------------------------------
+- Account closure requests must be reviewed and approved by a human supervisor.
+- Password reset can be performed via the self-service portal or by contacting support.
+- Profile updates (name, email, company) can be done through account settings.
+- Account deactivation temporarily suspends access but retains data.
+- Account reactivation is available within 180 days of deactivation.
+
+5. ESCALATION POLICY
+----------------------
+- Requests for escalation to management must be reviewed by a human supervisor.
+- Compensation requests exceeding $100 require management approval.
+- All escalations are logged and tracked for quality assurance.
+- Response to escalation requests: within 24 hours.
+- Customers requesting to speak with a manager will be connected within 2 business hours.
+
+6. DATA PRIVACY POLICY
+------------------------
+- All customer data is encrypted at rest and in transit.
+- ABC Technologies complies with GDPR, CCPA, and SOC 2 standards.
+- Customer data is never shared with third parties without explicit consent.
+- Customers can request a copy of their data at any time.
+- Data deletion requests are processed within 30 days.
+
+7. SUPPORT HOURS
+-----------------
+- Standard support: Monday to Friday, 9 AM to 6 PM (EST).
+- Premium support (Professional and Enterprise plans): 24/7 availability.
+- Holiday schedule: Reduced support on major US holidays.
+- Emergency support: Available for critical issues outside standard hours for Enterprise customers.
