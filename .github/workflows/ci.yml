@@ -33,5 +33,4 @@ jobs:
         run: python -m compileall -q config.py main.py graph memory nodes rag state
 
       - name: Run tests
-        run: pytest
-
+        run: python -m pytest
